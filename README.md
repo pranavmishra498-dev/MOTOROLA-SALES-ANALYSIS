@@ -3,7 +3,6 @@ Interactive Motorola sales analysis dashboard built with SQL and Power BI to unc
 📊 Motorola Sales Analysis Dashboard
 
 # Project Overview
-
 This project analyzes Motorola sales data to uncover valuable business insights using SQL and Power BI. The dashboard provides a clear view of sales performance, customer behavior, product trends, and regional performance, helping support data-driven business decisions.
 
 🎯 Objectives
@@ -33,7 +32,6 @@ This project analyzes Motorola sales data to uncover valuable business insights 
 - Interactive Filters and Slicers
 
 📂 Project Structure
-
 Motorola-Sales-Analysis/
 │── Data/
 │── SQL/
