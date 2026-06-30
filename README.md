@@ -42,7 +42,7 @@ Motorola-Sales-Analysis/
 │── README.md
 
 # Dashboard Preview
-![MOTOROLA SALES DASHBOARD](Screenshot 2026-06-30 075057.png)
+![MOTOROLA SALES DASHBOARD](DASHBOARD.png)
 
 🔍 Key Insights
 
