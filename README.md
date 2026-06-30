@@ -42,7 +42,7 @@ Motorola-Sales-Analysis/
 │── README.md
 
 # Dashboard Preview
-
+![MOTOROLA SALES DASHBOARD](Screenshot 2026-06-30 075057.png)
 
 🔍 Key Insights
 
@@ -61,6 +61,6 @@ Motorola-Sales-Analysis/
 
 📬 Contact
 
-If you have any suggestions or feedback, feel free to connect with me through GitHub or LinkedIn.
+If you have any suggestions or feedback, feel free to connect with me through GitHub or LinkedIn.PRANAV MISHRA
 
 ⭐ If you found this project useful, consider giving it a star!
